@@ -14,13 +14,13 @@
 
 ### 方式一：一行命令安装（推荐，支持 Agent Skills 生态客户端）
 
-适用于 Claude Code、Codex、Cursor、Gemini CLI、OpenCode、Antigravity 等支持标准 Agent Skills 的工具（需本机已安装 Node.js）：
+适用于 **Claude Code、Codex、Cursor、DSH（DeepSeek Harness）、Gemini CLI、OpenCode、Antigravity** 等读取 `~/.agents/skills` 或标准 Agent Skills 的工具（需本机已安装 Node.js）：
 
 ```bash
 npx -y skills add Jlonghan/local-file-organizer -g --all
 ```
 
-### 方式二：DSH（DeepSeek Harness）
+### 方式二：DSH（DeepSeek Harness，无 Node.js／手动方式）
 
 将 `skills/local-file-organizer` 放入 DSH 用户技能目录（若配置了 `DSH_HOME`，改为 `$DSH_HOME/skills/local-file-organizer`）：
 
